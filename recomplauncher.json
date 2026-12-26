@@ -8,9 +8,9 @@
     "label": "Your own USA Bomberman Online Dreamcast disc image (MK-51065 V1.004). Supported formats: .chd, .gdi, or .cue with its .bin tracks.",
     "dumps": [
       {
-        "name": "USA CUE sheet (descriptor only)",
-        "size": 360,
-        "crc32": "77e7cba3"
+        "name": "USA",
+        "size": 1187186112,
+        "crc32": "d1822f1b"
       }
     ]
   },
@@ -30,7 +30,8 @@
     ],
     "env": {
       "BMO_RECOMP_DISC": "{game}"
-    }
+    },
+    "opens": "game"
   },
   "settings": [
     {

@@ -88,9 +88,10 @@ counts with a 4:3 render target. By default the display mode follows RecompLaunc
 Big Picture, windowed on desktop); the display setting can override that. Launching
 the app normally still opens the existing Bomberman launcher.
 
-The current SDK does not read a Dreamcast game ID from CHD/GDI/CUE images. The profile includes
-Redump's 360-byte USA CUE-sheet checksum as a descriptor-only match; it does not verify the three
-referenced BIN tracks. CHD and GDI images remain accepted but do not get that CUE-only badge. No
+The current SDK does not read a Dreamcast game ID from CHD/GDI/CUE images. The profile includes the
+size and CRC32 of the USA disc's two data tracks (tracks 1 and 3, joined in disc order), worked out
+from Redump's values. A CUE or GDI image with the same data tracks shows as verified; the audio track
+is not checked. CHD images remain accepted but do not get that badge. No
 `prepare` step is needed: release builds already contain the native executable and read the player's
 disc image at runtime.
 
